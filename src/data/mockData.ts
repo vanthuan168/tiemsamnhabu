@@ -1,0 +1,161 @@
+import type { Category } from '@/types/category';
+import type { Product } from '@/types/product';
+
+export const MOCK_CATEGORIES: Category[] = [
+  {
+    id: 'cat-1',
+    name: 'Chè dưỡng nhan',
+    slug: 'che-duong-nhan',
+    description: 'Chè dưỡng nhan nấu từ thảo mộc tự nhiên, thanh mát và bổ dưỡng.',
+    is_active: true,
+    sort_order: 1,
+  },
+  {
+    id: 'cat-2',
+    name: 'Nước sâm',
+    slug: 'nuoc-sam',
+    description: 'Nước sâm thảo mộc nấu thủ công giải nhiệt mỗi ngày.',
+    is_active: true,
+    sort_order: 2,
+  },
+];
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: 'prod-1',
+    category_id: 'cat-1',
+    name: 'Chè dưỡng nhan',
+    slug: 'che-duong-nhan',
+    description:
+      'Chè dưỡng nhan Nhà Bu được hầm kỹ từ 12 vị thảo mộc tuyển chọn, vị ngọt thanh tự nhiên từ đường phèn, màu vàng hổ phách óng ả. Uống lạnh cực kỳ sảng khoái, giúp giải nhiệt và đẹp da mỗi ngày.',
+    ingredients:
+      'Tuyết yến, nhựa đào, bồ mễ, kỷ tử đỏ, táo đỏ thái lát, long nhãn, hạt sen, nấm tuyết, hạt chia, đường phèn tinh khiết.',
+    price: 20000,
+    is_active: true,
+    is_featured: true,
+    sort_order: 1,
+    created_at: '2026-01-01T00:00:00Z',
+    updated_at: '2026-01-01T00:00:00Z',
+    category: MOCK_CATEGORIES[0],
+    images: [
+      {
+        id: 'img-1-1',
+        product_id: 'prod-1',
+        image_url: '/images/menu-nha-bu.jpg',
+        storage_path: 'products/prod-1/main.jpg',
+        is_thumbnail: true,
+        sort_order: 1,
+      },
+      {
+        id: 'img-1-2',
+        product_id: 'prod-1',
+        image_url: '/images/san-pham-tu-lanh.jpg',
+        storage_path: 'products/prod-1/image-2.jpg',
+        is_thumbnail: false,
+        sort_order: 2,
+      },
+    ],
+  },
+  {
+    id: 'prod-2',
+    category_id: 'cat-2',
+    name: 'Sâm bí đao',
+    slug: 'sam-bi-dao',
+    description:
+      'Nước sâm bí đao đậm vị thảo mộc truyền thống, thơm dịu mùi lá dứa và thục địa. Nấu mới mỗi ngày, đóng chai sạch sẽ, giúp thanh lọc cơ thể và xua tan cái nóng.',
+    ingredients: 'Bí đao già, la hán quả, thục địa, lá dứa tươi, mía lau, đường phèn.',
+    price: 12000,
+    is_active: true,
+    is_featured: true,
+    sort_order: 2,
+    created_at: '2026-01-02T00:00:00Z',
+    updated_at: '2026-01-02T00:00:00Z',
+    category: MOCK_CATEGORIES[1],
+    images: [
+      {
+        id: 'img-2-1',
+        product_id: 'prod-2',
+        image_url: '/images/san-pham-tu-lanh.jpg',
+        storage_path: 'products/prod-2/main.jpg',
+        is_thumbnail: true,
+        sort_order: 1,
+      },
+      {
+        id: 'img-2-2',
+        product_id: 'prod-2',
+        image_url: '/images/menu-nha-bu.jpg',
+        storage_path: 'products/prod-2/image-2.jpg',
+        is_thumbnail: false,
+        sort_order: 2,
+      },
+    ],
+  },
+  {
+    id: 'prod-3',
+    category_id: 'cat-2',
+    name: 'Sâm rong biển',
+    slug: 'sam-rong-bien',
+    description:
+      'Sâm rong biển mát lành, kết hợp rong biển khô tự nhiên cùng các vị thảo mộc thanh nhiệt. Ngon hơn khi ướp lạnh, rất hợp cho cả gia đình sau bữa ăn hoặc ngày nắng nóng.',
+    ingredients: 'Rong biển khô, mía lau, rễ tranh, lá dứa, đường phèn thanh nhẹ.',
+    price: 12000,
+    is_active: true,
+    is_featured: true,
+    sort_order: 3,
+    created_at: '2026-01-03T00:00:00Z',
+    updated_at: '2026-01-03T00:00:00Z',
+    category: MOCK_CATEGORIES[1],
+    images: [
+      {
+        id: 'img-3-1',
+        product_id: 'prod-3',
+        image_url: '/images/san-pham-tu-lanh.jpg',
+        storage_path: 'products/prod-3/main.jpg',
+        is_thumbnail: true,
+        sort_order: 1,
+      },
+      {
+        id: 'img-3-2',
+        product_id: 'prod-3',
+        image_url: '/images/menu-nha-bu.jpg',
+        storage_path: 'products/prod-3/image-2.jpg',
+        is_thumbnail: false,
+        sort_order: 2,
+      },
+    ],
+  },
+  {
+    id: 'prod-4',
+    category_id: 'cat-2',
+    name: 'Sâm bông cúc',
+    slug: 'sam-bong-cuc',
+    description:
+      'Hương bông cúc vàng thoang thoảng dịu nhẹ, vị ngọt thanh dễ uống. Giúp thư giãn tinh thần, mát gan và dễ ngủ, phù hợp cho dân văn phòng và mọi lứa tuổi.',
+    ingredients: 'Bông cúc vàng sấy khô, kỷ tử, táo đỏ, cỏ ngọt, đường phèn.',
+    price: 12000,
+    is_active: true,
+    is_featured: true,
+    sort_order: 4,
+    created_at: '2026-01-04T00:00:00Z',
+    updated_at: '2026-01-04T00:00:00Z',
+    category: MOCK_CATEGORIES[1],
+    images: [
+      {
+        id: 'img-4-1',
+        product_id: 'prod-4',
+        image_url: '/images/menu-nha-bu.jpg',
+        storage_path: 'products/prod-4/main.jpg',
+        is_thumbnail: true,
+        sort_order: 1,
+      },
+      {
+        id: 'img-4-2',
+        product_id: 'prod-4',
+        image_url: '/images/san-pham-tu-lanh.jpg',
+        storage_path: 'products/prod-4/image-2.jpg',
+        is_thumbnail: false,
+        sort_order: 2,
+      },
+    ],
+  },
+];

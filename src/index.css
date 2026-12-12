@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tiệm Sâm Nhà Bu — Warm Herbal & Honey Amber Palette */
+  --color-cream-50: #fffdf5;
+  --color-cream-100: #fef7db;
+  --color-cream-200: #fdeba8;
+  --color-cream-300: #fcd970;
+
+  --color-amber-brand: #d97706;
+  --color-amber-deep: #9a3412;
+
+  --color-herbal-50: #f2f7f2;
+  --color-herbal-100: #dfecdf;
+  --color-herbal-500: #4d7c52;
+  --color-herbal-600: #3d6641;
+  --color-herbal-700: #2f5033;
+  --color-herbal-900: #2c1e16;
+  --color-herbal-950: #1f140e;
+
+  --color-earth-600: #8b4513;
+  --color-earth-700: #6f350d;
+  --color-earth-800: #55280a;
+
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-cream-50);
+    color: var(--color-herbal-950);
+  }
+}
